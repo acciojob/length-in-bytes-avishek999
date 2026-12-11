@@ -1,5 +1,5 @@
 const byteSize = (str) => {
-return str.length
+return new TextEncoder().encode(str).length;
   // write your code here
 };
 
